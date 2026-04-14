@@ -1,0 +1,7 @@
+baseURL = "http://109.199.109.123/"
+languageCode = "en-us"
+title = "Anon Thoughts.."
+theme = "bearblog"
+
+relativeURLs = true
+canonifyURLs = false
